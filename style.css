@@ -1,0 +1,48 @@
+vbody {
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* INTRO */
+#intro {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(#87ceeb, white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+#intro h1 {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#startBtn {
+    padding: 15px 30px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* GAME */
+#gameContainer {
+    display: none;
+    position: relative;
+}
+
+#gameCanvas {
+    display: block;
+}
+
+#jumpButton {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    width: 100px;
+    cursor: pointer;
+}
